@@ -201,7 +201,7 @@ The M3U playlist includes `catchup="default" catchup-days="7"` templates that au
   http://127.0.0.1:51041/catchup.abema/slots/abema-anime
   ```
 
-![Catchup Playback Preview](pic/catchup-playback.png)
+![Catchup Playback Preview](pic/cachup-playback.png)
 
 ---
 
